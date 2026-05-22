@@ -1,0 +1,55 @@
+
+> encra@1.0.0 dev
+> concurrently "npm run dev --prefix server" "npm run dev --prefix client"
+
+[0] 
+[0] > encra-server@1.0.0 dev
+[0] > tsx watch src/index.ts
+[0] 
+[1] 
+[1] > encra-client@1.0.0 dev
+[1] > vite
+[1] 
+[1] 
+[1]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m540[22m[2m[0m ms[22m
+[1] 
+[1]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[1] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[0] ✓ MongoDB connected
+[0] Server running on http://localhost:3000
+[0] Socket.IO running on http://localhost:3000
+[0] User connected: zubeZTJv10XPx1dSAAAC
+[0] User connected: dLSN7lfoNCMOavz5AAAD
+[0] User online: testuser (zubeZTJv10XPx1dSAAAC)
+[0] User online: friend (dLSN7lfoNCMOavz5AAAD)
+[0] [2026-05-18T12:27:27.296Z] GET /health
+[0] User disconnected: dLSN7lfoNCMOavz5AAAD
+[0] [2026-05-18T12:29:08.038Z] GET /users
+[0] [2026-05-18T12:29:08.056Z] GET /users
+[0] User connected: WntFzJbXhPPHSyyzAAAG
+[0] User online: friend (WntFzJbXhPPHSyyzAAAG)
+[0] User disconnected: zubeZTJv10XPx1dSAAAC
+[0] [2026-05-18T12:29:11.777Z] GET /users
+[0] [2026-05-18T12:29:11.782Z] GET /users
+[0] User connected: vuPMRQt3vtF3X-MYAAAJ
+[0] User online: testuser (vuPMRQt3vtF3X-MYAAAJ)
+[0] Message from 6a0afd821941d88c2ad6b267 to 6a0afe371941d88c2ad6b26d
+[0] [2026-05-18T12:45:55.164Z] GET /health
+[0] User disconnected: vuPMRQt3vtF3X-MYAAAJ
+[0] User disconnected: WntFzJbXhPPHSyyzAAAG
+[0] [2026-05-19T07:04:39.230Z] GET /users
+[0] [2026-05-19T07:04:39.408Z] GET /users
+[0] User connected: ikGCjipUjEnnF8XRAAAM
+[0] User online: friend (ikGCjipUjEnnF8XRAAAM)
+[0] Message from 6a0afe371941d88c2ad6b26d to 6a0afd821941d88c2ad6b267
+[0] [2026-05-19T07:11:14.045Z] GET /users
+[0] [2026-05-19T07:11:14.053Z] GET /users
+[0] User connected: G4PdYiyYiE05gqNCAAAP
+[0] User online: testuser (G4PdYiyYiE05gqNCAAAP)
+[0] User disconnected: G4PdYiyYiE05gqNCAAAP
+[0] [2026-05-19T07:11:21.017Z] GET /users
+[0] [2026-05-19T07:11:21.041Z] GET /users
+[0] User connected: sKeMzlpBXv7kUylcAAAS
+[0] User online: testuser (sKeMzlpBXv7kUylcAAAS)
+[0] User disconnected: ikGCjipUjEnnF8XRAAAM
+[0] User disconnected: sKeMzlpBXv7kUylcAAAS
